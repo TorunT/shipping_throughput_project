@@ -1,8 +1,7 @@
-## Figures
-![# Shipping Throughput Analysis: Monthly Loaded Containers (Imports vs Exports)
-Author: Your Name  
+# Shipping Throughput Analysis: Monthly Loaded Containers (Imports vs Exports)
+Author: Tulay Torun  
 Date: 2026 01 02  
-Repository: Paste your GitHub repo link here
+Repository: https://github.com/TorunT/shipping_throughput_project
 
 ## 1. Executive summary
 This project analyzes monthly loaded container throughput measured in TEUs and compares imports and exports over time. The analysis combines statistics and linear algebra to quantify differences and identify recurring seasonal structure.
@@ -102,7 +101,7 @@ Top 3 variance explained by SVD components for imports:
 0.963, 0.012, 0.010
 
 Interpretation:
-A single dominant component captures most of the variation in the imports Year by Month matrix. This suggests that imports have a strong and stable seasonal pattern across years.
+A single dominant component captures most of the variation in the imports Year by Month matrix. This summarizes variation in the centered matrix; it does not by itself establish stable seasonality across years.
 
 First SVD monthly pattern for imports:
 
@@ -117,6 +116,7 @@ Statistics and linear algebra provide complementary insights:
 From a shipping operations perspective, the results support the idea that planning should account for predictable seasonal variation and persistent import export imbalance in throughput.
 
 ## 7. Limitations
+* The ordinary bootstrap assumes independent observations; serial dependence may affect interval coverage.
 * This dataset covers a specific port authority scope and may not generalize to other ports.
 * Public datasets may contain revisions or reporting changes over time.
 * The analysis is descriptive and does not attempt to model causal drivers such as macroeconomics, labor events, policy changes, or extreme weather.
