@@ -36,3 +36,7 @@ This is descriptive analysis, not a forecasting or causal model. The ordinary bo
 ## Data source
 
 [New York State Open Data: Loaded Containers Monthly Imports and Exports](https://data.ny.gov/d/629s-5a55).
+
+## Reproducibility details
+
+The bootstrap uses 5,000 resamples with seed 42. Python 3.10 or newer is recommended.
